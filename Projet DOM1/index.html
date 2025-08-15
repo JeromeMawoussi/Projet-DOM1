@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panier d'achat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Mon Panier</h1>
+  <div class="cart">
+    <div class="cart-item">
+      <img src="https://via.placeholder.com/80" alt="Produit 1">
+      <div class="item-info">
+        <h2>Produit 1</h2>
+        <p class="price" data-price="20">20 €</p>
+        <div class="quantity">
+          <button class="minus">-</button>
+          <span class="qty">1</span>
+          <button class="plus">+</button>
+        </div>
+      </div>
+      <div class="item-actions">
+        <span class="heart">♡</span>
+        <span class="delete">🗑</span>
+      </div>
+    </div>
+
+    <div class="cart-item">
+      <img src="https://via.placeholder.com/80" alt="Produit 2">
+      <div class="item-info">
+        <h2>Produit 2</h2>
+        <p class="price" data-price="15">15 €</p>
+        <div class="quantity">
+          <button class="minus">-</button>
+          <span class="qty">2</span>
+          <button class="plus">+</button>
+        </div>
+      </div>
+      <div class="item-actions">
+        <span class="heart">♡</span>
+        <span class="delete">🗑</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="total">
+    Total : <span id="total-price">0 €</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
